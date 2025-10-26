@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="timer-container">
+        <div class="timer-display">00:00:00</div>
+        <div class="timer-controls">
+            <button id="start">Start</button>
+            <button id="pause" style="display: none;">Pause</button>
+            <button id="resume" style="display: none;">Resume</button>
+            <button id="stop" style="display: none;">Stop</button>
+            <button id="cancel" style="display: none;">Cancel</button>
+        </div>
+    </div>
+    <div class="stats-container">
+        <h2>Statistics</h2>
+        <div class="stats">
+            <div class="stat">
+                <h3>Today</h3>
+                <p id="stats-today">0h 0m</p>
+            </div>
+            <div class="stat">
+                <h3>This Week</h3>
+                <p id="stats-week">0h 0m</p>
+            </div>
+            <div class="stat">
+                <h3>This Month</h3>
+                <p id="stats-month">0h 0m</p>
+            </div>
+            <div class="stat">
+                <h3>This Year</h3>
+                <p id="stats-year">0h 0m</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
